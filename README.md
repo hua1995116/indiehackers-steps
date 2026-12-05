@@ -185,6 +185,8 @@ case2: 24年前的注册的公司
 
 相关信息：https://twitter.com/qiufenghyf/status/1757604024734687232
 
+> 2027 合规与官费参考（CC BY 4.0 开源数据）：外国个人 100% 持股的单人美国 LLC 即使全年零美国收入，只要有注资/垫付注册费等关联交易，仍须每年按时提交 Form 5472 + Pro Forma 1120（逾期或漏报自动罚款 $25,000），详见 [Form 5472 中文申报清单](https://llcformation.cc/zh/5472-biao?utm_source=github&utm_medium=guide&utm_campaign=indiehackers-steps)。如需对比怀俄明（$100 注册 + $60/年）、新墨西哥（$50 + $0/年）、特拉华（$110 + $400/年）等美国 50 州 2027 最新官费与 21 家代办机构 5 年总成本，可查看 [美国 LLC 注册费用 50 州开源对比](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong?utm_source=github&utm_medium=guide&utm_campaign=indiehackers-steps)（CERN Zenodo DOI: `10.5281/zenodo.24844656`）。
+
 
 *(注册的常见问题**
 
